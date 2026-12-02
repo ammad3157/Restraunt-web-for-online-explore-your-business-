@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#17130f">
+    <meta name="description" content="Freshly made Pakistani favourites, sizzling BBQ and delicious deals at Zaiqa House.">
+    <title>Zaiqa House | Desi Food, Made with Love</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Zaiqa House home">
+            <span class="brand-mark" aria-hidden="true">Z</span>
+            <span>ZAIQA <span class="brand-light">HOUSE</span><small>DESI FOOD, MADE WITH LOVE</small></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="#menu">Our menu</a>
+            <a href="#deals">Deals</a>
+            <a href="#about">Our story</a>
+        </nav>
+        <div class="header-actions">
+            <a class="header-demo" href="./index.html" target="_blank" rel="noopener noreferrer">Full website demo <span aria-hidden="true">↗</span></a>
+            <a class="header-order" href="#menu">Order now <span aria-hidden="true">↗</span></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow"><span></span> GOOD FOOD. GOOD MOOD.</p>
+                <h1>Har niwalay mein<br><em>ghar ka zaiqa.</em></h1>
+                <p class="hero-copy">Fresh, flavourful desi favourites made with love. Your next favourite meal is just a few clicks away.</p>
+                <a class="button button-primary" href="#menu">Explore the menu <span aria-hidden="true">↓</span></a>
+                <div class="hero-note"><span aria-hidden="true">✦</span> Freshly prepared, always.</div>
+            </div>
+            <div class="hero-art" aria-label="A delicious serving of biryani" role="img">
+                <div class="hero-glow"></div>
+                <div class="hero-food"><img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Fresh biryani served at Zaiqa House"></div>
+                <div class="floating-note"><span>★</span><div><strong>Made fresh</strong><small>with desi love</small></div></div>
+                <div class="hero-stamp">FULL<br>OF<br>ZAIQA</div>
+            </div>
+            <div class="hero-bottom"><span>01 — MADE FOR YOUR CRAVINGS</span><span>SCROLL TO EXPLORE ↓</span></div>
+        </section>
+
+        <section class="menu-section section-wrap" id="menu">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow"><span></span> THE GOOD STUFF</p>
+                    <h2>Our <em>menu</em></h2>
+                </div>
+                <p class="section-intro">From slow-cooked classics to your all-time favourites—there's something for every craving.</p>
+            </div>
+            <div class="menu-layout">
+                <div class="menu-main">
+                    <div class="category-list" role="group" aria-label="Filter menu by category" id="category-list"></div>
+                    <p class="whatsapp-menu-note" id="whatsapp-menu-note">WhatsApp order buttons activate after the restaurant's full number is entered in <code>script.js</code>.</p>
+                    <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+                </div>
+                <aside class="cart-panel" id="order">
+                    <div class="cart-heading"><div><p class="eyebrow">YOUR SELECTION</p><h3>Your order <span id="cart-count" class="cart-count">0</span></h3></div><span class="cart-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8.5h14l-1 11H6l-1-11Z"/><path d="M9 9V7a3 3 0 0 1 6 0v2"/></svg></span></div>
+                    <div class="cart-items" id="cart-items">
+                        <div class="empty-cart"><span aria-hidden="true">🍽️</span><p>Your table is waiting.</p><small>Add something delicious to get started.</small></div>
+                    </div>
+                    <div class="cart-footer">
+                        <div class="cart-total"><span>Total</span><strong id="cart-total">Rs 0</strong></div>
+                        <button class="button button-primary checkout-button" id="checkout-button" type="button" disabled>Place your order <span aria-hidden="true">→</span></button>
+                        <p class="cart-disclaimer">Your order summary will appear here for confirmation.</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="deals-section" id="deals">
+            <div class="section-wrap deals-inner">
+                <div class="deals-copy">
+                    <p class="eyebrow"><span></span> A LITTLE EXTRA LOVE</p>
+                    <h2>Good things<br>come in <em>deals.</em></h2>
+                    <p>More to share, more to savour. Pick a deal and make dinner the best part of your day.</p>
+                    <a class="button button-dark" href="#menu">Browse all deals <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="deals-list" id="deals-list"></div>
+            </div>
+        </section>
+
+        <section class="about-section section-wrap" id="about">
+            <div class="about-mark" aria-hidden="true">Z.</div>
+            <div>
+                <p class="eyebrow"><span></span> A TABLE FOR EVERYONE</p>
+                <h2>Good food tastes<br>better <em>together.</em></h2>
+            </div>
+            <p class="about-copy">At Zaiqa House, every dish is made fresh and served with a generous helping of desi warmth. Gather your people—there's always room for one more.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">Z</span><span>ZAIQA <span class="brand-light">HOUSE</span><small>DESI FOOD, MADE WITH LOVE</small></span></a>
+        <p>Made with <span aria-label="love">♥</span> and a little extra masala.</p>
+        <a href="#menu">Back to menu ↑</a>
+    </footer>
+
+    <dialog class="order-dialog" id="order-dialog" aria-labelledby="dialog-title">
+        <form method="dialog" class="dialog-content">
+            <button class="dialog-close" aria-label="Close order summary">×</button>
+            <p class="eyebrow"><span></span> LOOKING DELICIOUS</p>
+            <h2 id="dialog-title">Your order <em>summary</em></h2>
+            <div class="dialog-order" id="dialog-order"></div>
+            <div class="dialog-total"><span>Total</span><strong id="dialog-total">Rs 0</strong></div>
+            <p class="dialog-note">Send this order summary straight to the restaurant on WhatsApp.</p>
+            <button class="button button-whatsapp" id="whatsapp-order" type="button" disabled>
+                <svg viewBox="0 0 32 32" role="img" aria-label="WhatsApp"><path d="M16 .8A15 15 0 0 0 3.1 23.5L1 31l7.7-2A15.1 15.1 0 1 0 16 .8Zm0 27.5a12.4 12.4 0 0 1-6.3-1.7l-.5-.3-4.6 1.2 1.2-4.5-.3-.5A12.4 12.4 0 1 1 16 28.3Zm6.8-9.3c-.4-.2-2.2-1.1-2.6-1.2-.3-.1-.6-.2-.8.2s-.9 1.2-1.1 1.4c-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7.4-.7c.1-.2 0-.5 0-.7s-.8-2-.9-2.7c-.3-.7-.5-.7-.8-.7h-.7c-.2 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.5 1.5 3.7c.2.3 2.6 4 6.2 5.5.9.4 1.6.6 2.1.7.9.3 1.7.2 2.3.1.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.1-.4-.3-.8-.5Z"/></svg>
+                Send order on WhatsApp
+            </button>
+            <p class="whatsapp-config-note" id="whatsapp-config-note">Add the restaurant's full WhatsApp number in script.js to enable orders.</p>
+            <button class="button button-primary dialog-done">Got it <span aria-hidden="true">✓</span></button>
+        </form>
+    </dialog>
+</body>
+</html>
